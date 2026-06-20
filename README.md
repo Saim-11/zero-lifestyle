@@ -39,7 +39,4 @@ Feel free to fork this repo and submit a pull request.
 
 ---
 
-## 👨‍💻 Author
-**Muhammad Sohaib**  
-📧 Email: sohaibmuhammad429@gmail.com
-🔗 linkedin: https://www.linkedin.com/in/muhammad-sohaib-5b894524a/  
+
